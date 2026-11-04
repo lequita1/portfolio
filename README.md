@@ -16,6 +16,10 @@ A Roblox game made in Roblox Studio. You break an egg to discover different endi
 
 A simple pet-care app made with Flutter and SQLite. It keeps pet profiles, reminders, and activity records on the device and works offline.
 
+### WorkProof
+
+A web app that connects recent graduates in the Philippines with paid remote projects and turns accepted work into verifiable records for portfolios and résumés. Built with React, Express, and Firebase.
+
 ## Portfolio features
 
 - Dark and light mode

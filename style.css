@@ -141,6 +141,7 @@ section, footer { scroll-margin-top: 104px; }
 .game-vault-visual { background: #282824; color: #ece5c8; border-color: #727259; }
 .eggscavator-visual { background: #2a352f; color: #dce9df; border-color: #647e6b; }
 .pawcare-visual { background: #e8dfd5; color: #493d31; border-color: #897b6c; }
+.workproof-visual { background: #202d55; color: #f0edff; border-color: #697daf; }
 .visual-topline, .visual-bottomline { display: flex; align-items: center; justify-content: space-between; gap: 14px; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; line-height: 1.6; }
 .visual-topline { margin-bottom: 24px; }
 .visual-topline > span:last-child { font-family: var(--body); font-size: 22px; }
