@@ -163,6 +163,7 @@ section, footer { scroll-margin-top: 104px; }
 .project-copy h3 { margin-bottom: 15px; }
 .project-stack { display: flex; flex-wrap: wrap; list-style: none; padding: 0; gap: 8px 0; margin: 24px 0 0; color: var(--text); font-family: var(--mono); font-size: 13px; }
 .project-stack li + li::before { content: '/'; display: inline-block; color: var(--accent); margin-inline: 12px; }
+.project-link { margin-top: 24px; }
 .project-story { border-top: 1px solid var(--line); margin-top: 23px; }
 .project-story summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding-block: 12px; cursor: pointer; color: var(--accent); font-size: 15px; list-style: none; touch-action: manipulation; }
 .project-story summary::-webkit-details-marker { display: none; }
