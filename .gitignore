@@ -1,6 +1,11 @@
-# Local preview, publishing staging, and QA output are not assignment files.
+# Local preview, publishing staging, build artifacts, and QA output
+dist/
 tmp/
 .site-preview/
+.hallmark/
+.playwright-mcp/
 node_modules/
 output/
 *.log
+.agents/
+skills-lock.json

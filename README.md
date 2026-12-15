@@ -1,30 +1,34 @@
-# My Portfolio
+# Luigi Quita — Portfolio
 
-My personal portfolio, built with HTML, CSS, and JavaScript. It includes a short introduction, my projects, and my contact details.
+Personal portfolio for [iamluigiquita.cv](https://iamluigiquita.cv/), built with React, Vite, Tailwind CSS, Three.js, cannon-es, and GSAP in an MVVM folder structure.
 
-## Projects
+## Structure (MVVM)
 
-### Game Vault
+```text
+src/
+├── models/         # Portfolio data (profile, projects, skills, about)
+├── services/       # Three.js / cannon-es engines, theme, and clipboard helpers
+├── viewmodels/     # React hooks for project stage, 3D playground, theme, palette, toast
+├── views/          # Page sections (Header, Hero, Projects, 3D Playground, Skills, About & Contact)
+├── components/     # Reusable UI (SpotlightCard, CaseStudyModal, CommandPalette, TechIcon, SocialIcon)
+└── styles/         # Dark/light theme tokens and Tailwind CSS setup
+```
 
-A game browser I made with React and the RAWG API. You can search for games, filter by genre, and sort the results. The game cards show artwork, ratings, and release years.
+## Featured Projects
 
-### Eggscavator
+- **Game Vault** — React game browser powered by the RAWG API.
+- **Eggscavator** — Roblox Studio 3D story game with cutscenes, chapters, and multiple endings.
+- **PawCare** — Offline-first Flutter & SQLite pet-care app.
+- **WorkProof** — React, Express, and Firebase platform connecting recent graduates with paid remote projects.
 
-A Roblox game made in Roblox Studio. You break an egg to discover different endings and cutscenes, then unlock more chapters as you play.
+## Local Development
 
-### PawCare
+```bash
+npm install
+npm run dev
+npm run build
+```
 
-A simple pet-care app made with Flutter and SQLite. It keeps pet profiles, reminders, and activity records on the device and works offline.
+## Deployment
 
-### WorkProof
-
-A web app that connects recent graduates in the Philippines with paid remote projects and turns accepted work into verifiable records for portfolios and résumés. Built with React, Express, and Firebase.
-
-## Portfolio features
-
-- Dark and light mode
-- Mobile navigation menu
-- Expandable project descriptions
-- Full-size screenshots
-- Email, GitHub, and LinkedIn links with icons
-- Copy email button
+Pushes to `main` trigger `.github/workflows/deploy.yml`, which builds `dist/` and deploys to GitHub Pages (`iamluigiquita.cv`).
